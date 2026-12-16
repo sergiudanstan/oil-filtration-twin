@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frying-oil filtration unit (concept) with inline oil-quality sensor - digital twin</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./css/app.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<header id="top">
+  <div class="brand"><b>Frying-oil filtration machine</b> <span class="concept">concept: frying-oil filtration unit with inline oil-quality sensor</span></div>
+  <label class="ctl">Scenario <select id="scnSel"></select></label>
+  <div class="toggles">
+    <button id="tFlow" class="tog on" title="Flow dots on the pipes that carry oil, sample or air">Flow</button>
+    <button id="tPanels" class="tog" title="Hide the cabinet panels of the filtration unit and the control cabinet">Hide panels</button>
+    <button id="tPid" class="tog" title="Piping and instrumentation diagram (ISO 10628 style symbols)">P&amp;ID</button>
+    <a class="about" href="https://github.com/sergiudanstan/oil-filtration-twin#readme" target="_blank" rel="noopener" title="README, assumptions and tests">Readme</a>
+  </div>
+</header>
+<div id="banner"><span id="bannerLabel" class="pill"></span><span id="bannerText" class="dim"></span></div>
+<main>
+  <section id="viewport">
+    <canvas id="c3d"></canvas>
+    <div id="presets"></div>
+    <div id="hud"></div>
+    <div id="legend">
+      <div><i class="sw" style="background:#f0a050"></i>oil, main loop</div><div><i class="sw" style="background:#22d3ee"></i>sample branch</div>
+      <div><i class="sw" style="background:#e5e7eb"></i>air purge</div><div><i class="sw" style="background:#4ade80"></i>valve open</div>
+    </div>
+    <div id="hint">drag = rotate, right-drag = pan, wheel = zoom, click = part info</div>
+    <div id="loading">Loading model ...</div>
+    <div id="pid" class="hidden"><div class="pidbar"><b>P&amp;ID</b> <span class="dim">live; generated from the same pipe graph as the 3D machine; click a symbol for part info</span><button id="pidClose">Close</button></div><div class="pidscroll" id="pidBody"></div></div>
+  </section>
+  <aside id="side">
+    <nav id="tabs"><button data-tab="seq" class="on">Sequence</button><button data-tab="part">Part</button><button data-tab="checks">Checks</button><button data-tab="about">About</button></nav>
+    <div id="tab-seq" class="tab on"></div><div id="tab-part" class="tab"><p class="dim">Click a part in the 3D view or a symbol in the P&amp;ID.</p></div>
+    <div id="tab-checks" class="tab"></div><div id="tab-about" class="tab"></div>
+  </aside>
+</main>
+<section id="dock">
+  <div class="pane"><div class="panehead"><b>Kettles</b><span class="dim">last valid sensor result</span></div><div class="panebody" id="hmiK"></div></div>
+  <div class="pane"><div class="panehead"><b>TPM trend</b><span class="dim">markers = latched sensor values, line = true value (simulation)</span></div><div class="panebody" style="padding:0"><canvas id="trend"></canvas></div></div>
+  <div class="pane"><div class="panehead"><b>Sensor registers</b><span class="dim">name, raw, value</span></div><div class="panebody" id="hmiR"></div></div>
+  <div class="pane"><div class="panehead"><b>Log</b><button id="lEv" class="on">Events</button><button id="lHa">HACCP</button></div><div class="panebody" id="hmiL"></div></div>
+</section>
+<footer id="timeline">
+  <button id="play" title="Play / pause (space)">Play</button>
+  <label class="ctl">Speed <select id="speed"><option>1</option><option>4</option><option>8</option><option selected>16</option><option>32</option><option>64</option></select></label>
+  <input id="scrub" type="range" min="0" max="1000" value="0"><span id="time" class="mono"></span><span id="stepName"></span>
+</footer>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

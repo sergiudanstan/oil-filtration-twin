@@ -1,0 +1,249 @@
+[
+  {
+    "file": "kit_coolant_pump_default.glb",
+    "title": "Coolant pump",
+    "variant": "default",
+    "dimensions_m": [
+      0.1682,
+      0.1215,
+      0.185
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Coolant pump\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_coolant_pump"
+  },
+  {
+    "file": "kit_extraction_filter_cassette_small.glb",
+    "title": "Extraction filter cassette",
+    "variant": "small",
+    "dimensions_m": [
+      0.38,
+      0.32,
+      0.701
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Extraction filter cassette\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_extraction_filter_cassette"
+  },
+  {
+    "file": "kit_hydraulic_filter_default.glb",
+    "title": "Hydraulic filter",
+    "variant": "default",
+    "dimensions_m": [
+      0.133,
+      0.1166,
+      0.3605
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Hydraulic filter\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_hydraulic_filter"
+  },
+  {
+    "file": "kit_butterfly_valve_wafer_small.glb",
+    "title": "Butterfly valve wafer",
+    "variant": "small",
+    "dimensions_m": [
+      0.2866,
+      0.2893,
+      0.2368
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Butterfly valve wafer\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_butterfly_valve_wafer"
+  },
+  {
+    "file": "kit_solenoid_valve_2way_brass_small.glb",
+    "title": "Solenoid valve 2way brass",
+    "variant": "small",
+    "dimensions_m": [
+      0.2024,
+      0.1131,
+      0.1195
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Solenoid valve 2way brass\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_solenoid_valve_2way_brass"
+  },
+  {
+    "file": "kit_check_valve_inline_default.glb",
+    "title": "Check valve inline",
+    "variant": "default",
+    "dimensions_m": [
+      0.2348,
+      0.032,
+      0.0665
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Check valve inline\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_check_valve_inline"
+  },
+  {
+    "file": "kit_valve_default.glb",
+    "title": "Valve",
+    "variant": "default",
+    "dimensions_m": [
+      0.179,
+      0.0616,
+      0.0799
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Valve\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_valve"
+  },
+  {
+    "file": "kit_inline_flow_meter_default.glb",
+    "title": "Inline flow meter",
+    "variant": "default",
+    "dimensions_m": [
+      0.1508,
+      0.0848,
+      0.0934
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Inline flow meter\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_inline_flow_meter"
+  },
+  {
+    "file": "kit_heater_band_small.glb",
+    "title": "Heater band",
+    "variant": "small",
+    "dimensions_m": [
+      0.02,
+      0.0742,
+      0.088
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Heater band\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_heater_band"
+  },
+  {
+    "file": "kit_pressure_tank_small.glb",
+    "title": "Pressure tank",
+    "variant": "small",
+    "dimensions_m": [
+      0.26,
+      0.2537,
+      0.6208
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Pressure tank\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_pressure_tank"
+  },
+  {
+    "file": "kit_tank_sight_glass_gauge_default.glb",
+    "title": "Tank sight glass gauge",
+    "variant": "default",
+    "dimensions_m": [
+      0.03,
+      0.156,
+      0.0321
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Tank sight glass gauge\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_tank_sight_glass_gauge"
+  },
+  {
+    "file": "kit_tank_filler_breather_cap_small.glb",
+    "title": "Tank filler breather cap",
+    "variant": "small",
+    "dimensions_m": [
+      0.105,
+      0.1066,
+      0.1133
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Tank filler breather cap\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_tank_filler_breather_cap"
+  },
+  {
+    "file": "kit_ultrasonic_level_sensor_default.glb",
+    "title": "Ultrasonic level sensor",
+    "variant": "default",
+    "dimensions_m": [
+      0.065,
+      0.1123,
+      0.0692
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Ultrasonic level sensor\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_ultrasonic_level_sensor"
+  },
+  {
+    "file": "kit_hmi_panel_small.glb",
+    "title": "HMI panel",
+    "variant": "small",
+    "dimensions_m": [
+      0.2,
+      0.0654,
+      0.3
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"HMI panel\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_hmi_panel"
+  },
+  {
+    "file": "kit_plc_rack_default.glb",
+    "title": "PLC rack",
+    "variant": "default",
+    "dimensions_m": [
+      0.266,
+      0.1376,
+      0.14
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"PLC rack\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_plc_rack"
+  },
+  {
+    "file": "kit_contactor_motor_starter_default.glb",
+    "title": "Contactor motor starter",
+    "variant": "default",
+    "dimensions_m": [
+      0.1889,
+      0.1151,
+      0.0696
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Contactor motor starter\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_contactor_motor_starter"
+  },
+  {
+    "file": "kit_sheet_metal_enclosure_default.glb",
+    "title": "Sheet metal enclosure",
+    "variant": "default",
+    "dimensions_m": [
+      0.6091,
+      0.458,
+      0.8
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Sheet metal enclosure\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_sheet_metal_enclosure"
+  },
+  {
+    "file": "kit_levelling_foot_default.glb",
+    "title": "Levelling foot",
+    "variant": "default",
+    "dimensions_m": [
+      0.06,
+      0.06,
+      0.0858
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Levelling foot\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_levelling_foot"
+  },
+  {
+    "file": "kit_castor_default.glb",
+    "title": "Swivel castor",
+    "variant": "default",
+    "dimensions_m": [
+      0.1469,
+      0.0838,
+      0.154
+    ],
+    "licence": "CC-BY-4.0",
+    "attribution": "\"Swivel castor\" by FabKit, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+    "url": "https://fabkit.dev/asset?id=kit_castor"
+  }
+]

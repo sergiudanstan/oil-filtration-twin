@@ -1,0 +1,23 @@
+{
+  "name": "oil-filtration-twin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Concept digital twin of a frying-oil filtration unit with an inline oil-quality sensor on a dedicated sampling branch",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/sanitize.mjs && node tests/run.mjs",
+    "test:perturb": "node tests/perturb_all.mjs",
+    "test:smoke": "node tests/smoke.mjs",
+    "components": "node tools/fetch_components.mjs && node tools/build_kits.mjs",
+    "sensor": "uv run tools/make_sensor_envelope.py",
+    "serve": "node tools/serve.mjs 8771"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "draco3dgltf": "1.5.9",
+    "meshoptimizer": "1.3.0",
+    "playwright-core": "1.65.2"
+  }
+}
