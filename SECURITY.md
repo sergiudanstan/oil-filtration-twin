@@ -33,8 +33,8 @@ Out of scope: vulnerabilities in three.js (report upstream), the accuracy of the
 
 ## Supply chain
 
-CI runs the station checks (and a perturbed run that must fail), a headless page smoke test on every push, `npm audit` on the tooling, `pip-audit` on the hash-pinned CI toolchain, CodeQL, and `zizmor` on the workflows. Actions are pinned to full commit SHAs and kept current by Dependabot. Releases attach a source archive with Sigstore build provenance:
+CI runs the sanitization and deterministic scenario checks, deliberate perturbations, a headless page smoke test, and `npm audit` on the locked JavaScript tooling. GitHub Actions are pinned to full commit SHAs. Tagged releases validate the source and attach a source archive with GitHub build provenance:
 
 ```
-gh attestation verify oil-filtration-twin-v0.1.0.tar.gz --repo sergiudanstan/oil-filtration-twin
+gh attestation verify oil-filtration-twin-v0.1.1.tar.gz --repo sergiudanstan/oil-filtration-twin
 ```
