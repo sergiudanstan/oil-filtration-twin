@@ -22,6 +22,8 @@ jobs:
           node-version: "24"
       - name: Install test dependencies from the lockfile
         run: npm ci --ignore-scripts
+      - name: Audit locked tooling dependencies
+        run: npm audit --audit-level=high
       - name: Sanitization gate and deterministic checks
         run: npm test
       - name: Perturbed runs and the gate mutant must fail (proves the checks can fail)
